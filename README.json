@@ -15,11 +15,11 @@
             "id": 638513786,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T08:02:11Z",
+            "last_commit": "2026-12-01T06:43:13Z",
             "open_issues": 29,
             "owner": "Anil-matcha",
             "repo": "Open-Generative-AI",
-            "stars": 37068,
+            "stars": 37332,
             "topics": [
               "ai-image-generation",
               "ai-video-generation",
@@ -29,13 +29,13 @@
               "invideo-alternative",
               "kling-ai",
               "lipsync",
-              "litellm-alternative",
               "midjourney-alternative",
-              "muapi",
               "open-source",
               "openrouter-alternative",
+              "seedance-api",
               "seedance2",
               "sora-alternative",
+              "spicyapi",
               "text-to-image",
               "text-to-video",
               "uncensored",
@@ -103,7 +103,7 @@
             "open_issues": 0,
             "owner": "Anil-matcha",
             "repo": "Flux-3-Dev-API",
-            "stars": 183,
+            "stars": 184,
             "topics": [
               "ai-image",
               "ai-image-generation",
@@ -271,7 +271,7 @@
             "open_issues": 0,
             "owner": "SamurAIGPT",
             "repo": "nano-banana-generator",
-            "stars": 45,
+            "stars": 44,
             "topics": [
               "ai-art-generator",
               "ai-image-generator",
@@ -383,6 +383,27 @@
         },
         {
           "node_type": "item",
+          "title": "muapi-skills",
+          "description": "runtime for generative-media prompts",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Agent skills for Muapi: one-command install for Claude Code, Cursor, Codex and Gemini CLI to discover, price and run 500+ image, video, audio and LLM models.",
+            "homepage": null,
+            "id": 1399777082,
+            "language": "Shell",
+            "license": "MIT",
+            "last_commit": "2026-10-01T21:09:29Z",
+            "open_issues": 1,
+            "owner": "SamurAIGPT",
+            "repo": "muapi-skills",
+            "stars": 21,
+            "topics": []
+          },
+          "first_seen": "2026-10-01T17:11:00.684Z"
+        },
+        {
+          "node_type": "item",
           "title": "awesome-uncensored-ai-image-models",
           "description": "Filtering-, access-, and licensing-focused companion catalog for local and hosted image model variants",
           "children": [],
@@ -422,27 +443,6 @@
             ]
           },
           "first_seen": "2026-08-28T21:17:15.048Z"
-        },
-        {
-          "node_type": "item",
-          "title": "muapi-skills",
-          "description": "runtime for generative-media prompts",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Agent skills for Muapi: one-command install for Claude Code, Cursor, Codex and Gemini CLI to discover, price and run 500+ image, video, audio and LLM models.",
-            "homepage": null,
-            "id": 1399777082,
-            "language": "Shell",
-            "license": "MIT",
-            "last_commit": "2026-10-01T21:09:29Z",
-            "open_issues": 1,
-            "owner": "SamurAIGPT",
-            "repo": "muapi-skills",
-            "stars": 20,
-            "topics": []
-          },
-          "first_seen": "2026-10-01T17:11:00.684Z"
         },
         {
           "node_type": "item",
@@ -916,11 +916,11 @@
             "id": 589831718,
             "language": "Python",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-30T23:40:19Z",
-            "open_issues": 5683,
+            "last_commit": "2026-12-02T07:47:45Z",
+            "open_issues": 5687,
             "owner": "Comfy-Org",
             "repo": "ComfyUI",
-            "stars": 149368,
+            "stars": 149576,
             "topics": [
               "ai",
               "comfy",
@@ -945,10 +945,10 @@
             "language": "Python",
             "license": "GPL-3.0",
             "last_commit": "2025-12-01T19:17:07Z",
-            "open_issues": 315,
+            "open_issues": 316,
             "owner": "lllyasviel",
             "repo": "Fooocus",
-            "stars": 54007,
+            "stars": 54015,
             "topics": []
           },
           "first_seen": "2026-08-28T21:17:15.048Z"
@@ -965,11 +965,11 @@
             "id": 525592995,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T23:37:34Z",
-            "open_issues": 307,
+            "last_commit": "2026-12-02T01:19:37Z",
+            "open_issues": 311,
             "owner": "invoke-ai",
             "repo": "InvokeAI",
-            "stars": 29199,
+            "stars": 29211,
             "topics": [
               "ai-art",
               "artificial-intelligence",
@@ -993,7 +993,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T23:48:44.704Z",
+    "last_updated": "2026-12-02T08:21:24.645Z",
     "original_repository_info": {
       "archived": false,
       "description": "The most complete, up-to-date comparison of AI image generation models — which model, via which API, at what price.",
